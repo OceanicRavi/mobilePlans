@@ -1,0 +1,6 @@
+@TwoDegrees.MobilePlans.API_HostAddress = http://localhost:5163
+
+GET {{TwoDegrees.MobilePlans.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
